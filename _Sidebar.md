@@ -16,3 +16,11 @@
 * [Как помочь](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributing)
 * [Разработчики](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributors)
 * [ЧаВо](https://github.com/SethClydesdale/forumactif-edge/wiki/Frequently-Asked-Questions)
+
+:file_folder: Другое
+* [Сайт](https://sethclydesdale.github.io/forumactif-edge/ru)
+* [Возможности](https://github.com/SethClydesdale/forumactif-edge/wiki/Features)
+* [Темы](https://github.com/SethClydesdale/forumactif-edge/wiki/Themes)
+* [Техническое обслуживание](https://github.com/SethClydesdale/forumactif-edge/wiki/Maintenance)
+
+:abc: [Выбрать язык](https://github.com/SethClydesdale/forumactif-edge/wiki/Select-Language)
