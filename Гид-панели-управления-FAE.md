@@ -23,9 +23,9 @@
 - [Зачем нужна кнопка «Управление темами»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management)
 - [Зачем нужна кнопка «Управление плагинами»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Plugin-Management)
 
-### Other
-General questions that don't require permissions.
+### Другое
+Основные вопросы, которые не требуют ответов.
 
-- [What is this "Maintenance" message for ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Maintenance)
+- [Для чего сообщение «Техническое обслуживание»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Maintenance)
 
-Got a question that's not answered here ? Let us know by [opening a new issue](https://github.com/SethClydesdale/forumactif-edge/wiki/Support-and-Discussion) !
+Есть вопрос, на который здесь нет ответа? Задайте его через «[Issues](https://github.com/SethClydesdale/forumactif-edge/wiki/Support-and-Discussion)»!
