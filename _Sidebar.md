@@ -6,8 +6,13 @@
 * [Удаление](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstalling)
 * [Проверка обновлений](https://github.com/SethClydesdale/forumactif-edge/wiki/Checking-for-updates)
 * [Перевод](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
-* 
-* 
-* 
-* 
-* 
+* [Основные настройки](https://github.com/SethClydesdale/forumactif-edge/wiki/General-Settings)
+* [Цвета](https://github.com/SethClydesdale/forumactif-edge/wiki/Colors)
+* [Управление темами](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management)
+* [Управление плагинами](https://github.com/SethClydesdale/forumactif-edge/wiki/Theme-Management)
+
+:busts_in_silhouette: Сообщество
+* [Поддержка и обсуждение](https://github.com/SethClydesdale/forumactif-edge/wiki/Support-and-Discussion)
+* [Как помочь](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributing)
+* [Разработчики](https://github.com/SethClydesdale/forumactif-edge/wiki/Contributors)
+* [ЧаВо](https://github.com/SethClydesdale/forumactif-edge/wiki/Frequently-Asked-Questions)
