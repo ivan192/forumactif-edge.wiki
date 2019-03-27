@@ -6,16 +6,16 @@
 
 Чтобы узнать больше о возможностях панели управления FAE, пожалуйста, щелкните по любой ссылке ниже, которая вас интересует.
 
-### Founder Only Actions
-The actions below can only be used by the forum Founder.
+### Действия только основателя
+Перечисленные ниже действия могут быть выполнены только основателем форума.
 
-- [What does "Install" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Installing)
-- [What does "Reinstall" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Reinstalling)
-- [What does "Uninstall" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstalling)
-- [What does "Check for updates" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Checking-for-updates)
-- [What does "Change language" do ?](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
+- [Что делает «Установить»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Installing)
+- [Что делает «Переустановить»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Reinstalling)
+- [Что делает «Удалить»](https://github.com/SethClydesdale/forumactif-edge/wiki/Uninstalling)
+- [Что делает «Проверить обновления»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Checking-for-updates)
+- [Что делает «Смена языка»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Translating)
 
-### Founder and Co-Admin Actions
+### Действия основателя и со-администратора
 The actions below can be used by both the forum Founder and their Co-Administrators.
 
 - [What is "General Settings" ?](https://github.com/SethClydesdale/forumactif-edge/wiki/General-Settings)
