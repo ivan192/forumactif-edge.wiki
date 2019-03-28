@@ -21,11 +21,11 @@
 - [Зачем нужна кнопка «Основные настройки»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Основные-настройки)
 - [Зачем нужна кнопка «Цвета»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Цвета)
 - [Зачем нужна кнопка «Управление темами»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Управление-темами)
-- [Зачем нужна кнопка «Управление плагинами»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Управление-плагинами)
+- [Зачем нужна кнопка «Управление плагинами»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Управление-плагинами)
 
 ### Другое
 Основные вопросы, которые не требуют ответов.
 
-- [Для чего сообщение «Техническое обслуживание»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Maintenance)
+- [Для чего сообщение «Техническое обслуживание»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Техническое-обслуживавние)
 
-Есть вопрос, на который здесь нет ответа? Задайте его через «[Issues](https://github.com/SethClydesdale/forumactif-edge/wiki/Support-and-Discussion)»!
+Есть вопрос, на который здесь нет ответа? Задайте его через «[Issues](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Поддержка-и-обсуждение)»!
