@@ -18,10 +18,10 @@
 ### Действия основателя и администратора
 Перечисленные ниже действия могут быть выполнены как основателем форума, так и его администраторами.
 
-- [Зачем нужна кнопка «Основные настройки»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Основные настройки)
+- [Зачем нужна кнопка «Основные настройки»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Основные-настройки)
 - [Зачем нужна кнопка «Цвета»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Цвета)
-- [Зачем нужна кнопка «Управление темами»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Управление темами)
-- [Зачем нужна кнопка «Управление плагинами»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Управление плагинами)
+- [Зачем нужна кнопка «Управление темами»?](https://github.com/SethClydesdale/forumactif-edge/wiki/ru/Управление-темами)
+- [Зачем нужна кнопка «Управление плагинами»?](https://github.com/SethClydesdale/forumactif-edge/wiki/Управление-плагинами)
 
 ### Другое
 Основные вопросы, которые не требуют ответов.
